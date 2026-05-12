@@ -1,0 +1,4 @@
+[project]
+name = "minidb_advanced"
+version = "0.1.0"
+dependencies = []

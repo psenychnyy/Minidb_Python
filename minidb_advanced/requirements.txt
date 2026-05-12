@@ -1,0 +1,2 @@
+# minidb has no third-party dependencies — standard library only.
+# Python >= 3.10 recommended (uses match/case-free union types via X | Y in hints).
